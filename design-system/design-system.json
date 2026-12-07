@@ -1,0 +1,25 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-07T09:30:00Z"
+ },
+ "title": "Finora",
+ "namespace": "Finora",
+ "libraries": [],
+ "sections": {},
+ "groups": [],
+ "assetGroups": {},
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Manjit",
+  "at": "2026-12-07T09:30:00Z",
+  "via": "Claude",
+  "note": "First version: tokens, brand book, roadmap, 9 component previews, cover."
+ }
+}
